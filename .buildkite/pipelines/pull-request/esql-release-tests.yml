@@ -21,5 +21,3 @@ steps:
           diskSizeGb: 350
           machineType: n4-custom-32-98304
           diskType: hyperdisk-balanced
-        env:
-          EXTRA_GRADLE_ARGS: "--configuration-cache"

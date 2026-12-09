@@ -103,6 +103,9 @@
     ":x-pack:plugin:esql:qa:server": [
       "releaseTestCheck"
     ],
+    ":x-pack:plugin:esql:qa:server:arrow-interop": [
+      "releaseTestCheck"
+    ],
     ":x-pack:plugin:esql:qa:server:mixed-cluster": [
       "releaseTestCheck"
     ],

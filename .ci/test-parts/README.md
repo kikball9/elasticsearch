@@ -91,8 +91,8 @@ slowest version's duration of each task. A split task that a version does not ha
 Splitting is off here too (`maxShards` 1), so the long upgrade suites set the slowest parts (with the `yamlBwcTest`
 they wait for, which the planner does not count). With it on, long upgrade suites would be split by test class; each upgrade test class starts its own cluster, so a class never spans shards. Some BWC test tasks depend on another test task of their project (rolling upgrade's `bwcTest` on its
 `yamlBwcTest`); those run in their project's home part only, like every test task that is not split. As for
-`bcUpgradeTest`, the suite holds only the projects its assignment places. The pull request jobs run
-with the configuration cache, which the planner assumes; intake does not use it yet, so its BWC parts take longer. Regenerate with `./gradlew generateBwcTestPartAssignment`.
+`bcUpgradeTest`, the suite holds only the projects its assignment places. The part jobs run with
+the configuration cache, which the planner assumes. Regenerate with `./gradlew generateBwcTestPartAssignment`.
 
 ## Refreshing
 
